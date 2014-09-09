@@ -65,3 +65,29 @@ Para alterar o conteúdo da variável booleano para falso o seguinte comando dev
 
 `variavel = falso`
 
+### Operadores Lógicos e Relacionais
+
+A linguagem R-Educ possui os seguintes operadores lógicos e relacionais:
+
+`e - e lógico`
+
+`ou - ou lógico`
+
+`! - não lógico`
+
+`= - igual`
+
+`!= - diferente`
+
+`> - maior que`
+
+`< - menor que`
+
+`>= - maior ou igual que`
+
+`<= - menor ou igual que`
+
+### Controladores de fluxo
+
+A linguagem R-Educ possui as seguintes estruturas controladoras de fluxo: **se**, **enquanto**, **repita**, **teste**, **farei**, **para** e **sair**.
+
