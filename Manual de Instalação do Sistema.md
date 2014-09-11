@@ -7,6 +7,8 @@ Aqui neste documento, serão descritos os procedimentos para plena configuraçã
 1. Instalando e configurando o Java Development Kit
 2. Instalando e configurando o _framework_ Groovy on Grails
 3. Instalando e configurando o banco de dados MySQL
+4. Executando o sistema em um ambiente de desenvolvimento local
+5. Realizando o _deploy_ da aplicação em um ambiente de produção
 
 # Instalando e configurando o Java Development Kit
 
