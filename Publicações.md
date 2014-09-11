@@ -1,4 +1,4 @@
-O projeto W-Educ apresentado nesta Wiki está sendo divulgado na comunidade científica. Nesta página, apresentaremos os links das principais publicações relativas a este trabalho. Desde o software ao qual ele representa uma extensão até a sua versão atual:
+O projeto W-Educ apresentado nesta Wiki está sendo divulgado na comunidade científica. Nesta página, apresentaremos os links das principais publicações relativas a este trabalho. Desde o software ao qual ele representa uma extensão até a sua versão atual.
 
 ### RoboEduc
 
