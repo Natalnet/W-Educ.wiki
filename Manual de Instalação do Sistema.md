@@ -57,7 +57,7 @@ mysql>
 
 ## Criando o _schema_
 
-Nosso sistema precisará de um _schema_ para funcionar. Vulgarmente conhecido como "banco", pode ser criado acessando através de um terminal e com a utilização de senha, o servidor MySQL, exatamente como feito no tópico anterior:
+Nosso sistema precisará de um _schema_ para funcionar. Vulgarmente conhecido como "banco", pode ser criado, acessando através de um terminal e com a utilização de senha, o servidor MySQL, exatamente como feito no tópico anterior:
 
 `$ mysql -u root -p`
 
