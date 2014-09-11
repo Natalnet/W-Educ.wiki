@@ -84,10 +84,11 @@ Algo semelhante a isto deverá ser exibido:
 
 ## Criando um usuário
 
-Apenas com o usuário _root_ do banco de dados e possível realizar qualquer operação em qualquer _schema_ cadastrado, mas isso é uma prática extremamente insegura e não recomendada. Para acessar o banco de dados de forma adequada, o sistema deve ter seu próprio nome de usuário. Vamos criar um usuário, ainda no MySQL, com o seguinte comando SQL:
+Apenas com o usuário _root_ do banco de dados e possível realizar qualquer operação em qualquer _schema_ cadastrado, mas isso é uma prática extremamente insegura e não recomendada. Para acessar o banco de dados de forma adequada, o sistema deve ter seu próprio nome de usuário. Vamos criar um usuário, ainda no MySQL, com os seguintes comando SQL:
 
 ```SQL
 CREATE USER 'weduc'@'%' IDENTIFIED BY 'r]:{-(3C1;k/Y5N';
+SET PASSWORD FOR weduc = PASSWORD('r]:{-(3C1;k/Y5N');
 ```
 
 Assim foi criado o usuário __weduc__ identificado pela senha __r]:{-(3C1;k/Y5N__. A senha foi gerada através [deste site](https://strongpasswordgenerator.com/). Por questões de segurança, recomendamos que uma nova senha seja gerada para sua própria instalação.
