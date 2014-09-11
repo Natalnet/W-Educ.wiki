@@ -1,6 +1,6 @@
 O projeto W-Educ apresentado nesta Wiki está sendo divulgado na comunidade científica. Nesta página, apresentaremos os links das principais publicações relativas a este trabalho. Desde o software ao qual ele representa uma extensão até a sua versão atual:
 
-# RoboEduc
+### RoboEduc
 
 [RoboEduc - A pedagogical tool to suport educational robotics](http://www.fie-conference.org/fie2009/papers/1288.pdf)
 [RoboEduc - Um Software para programação em níveis](http://www.br-ie.org/WIE2010/pdf/sp02_07.pdf)
