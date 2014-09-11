@@ -112,7 +112,7 @@ A estrutura enquanto da linguagem R-Educ representa um comando de repetição co
 
     comandos
 
-`}
+`}`
 
 **Farei**
 
