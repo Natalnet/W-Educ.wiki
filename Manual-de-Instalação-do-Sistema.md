@@ -1,5 +1,7 @@
 # Introdução
 
+__EM CONSTRUÇÃO__
+
 Aqui neste documento, serão descritos os procedimentos para plena configuração do sistema W-Educ para que não existam dúvidas quanto a sua instalação. Se houver qualquer dúvida, pode-se entrar em contato com a organização Natalnet, com algum dos desenvolvedores ou qualquer outro membro da comunidade, pra que este material possa ser constantemente melhorado e os questionamentos sobre a instalação e configuração do sistema possam ser plenamente elucidados.
 
 # Índice
@@ -18,7 +20,7 @@ O Grails é um _framework_ feito para a linguagem de programação Groovy. Apesa
 
 O banco de dados escolhido para a utilização no sistema foi o MySQL 5.6 em sua versão comunitária e gratuita, por ele ser de fácil instalação no Ubuntu Linux versão 14.04, que é bastante atual e conta com suporte estendido (LTS) por mais 5 anos.
 
-## Instalando o MySQL 5.6 no Ubuntu Linux 14.04 LTS
+## Instalando o MySQL 5.6 no Ubuntu
 
 Num terminal, digite os seguintes comandos:
 
