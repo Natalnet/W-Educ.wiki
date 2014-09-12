@@ -16,6 +16,67 @@ Aqui neste documento, serão descritos os procedimentos para plena configuraçã
 
 O Grails é um _framework_ feito para a linguagem de programação Groovy. Apesar de não ser exatamente Java - mesmo apresentand diversas semelhanças - a linguagem é executada na Máquina Virtual Java. Para isso, deveremos instalar um kit de desenvolvimento atual da plataforma, compatível com o Java 8.
 
+## Download
+
+O Java Development Kit está disponível para download no site oficial da Oracle [clicando aqui](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+
+Certifique-se de escolher a versão correta para o seu sistema operacional, nesse caso, vamos realizar o download do pacote _.tar.gz_ para Linux.
+
+Atente também para a arquitetura alvo. No nosso caso, a máquina e o Ubuntu Linux instalado estão operando com um processador de 64 bits, então o arquivo baixado foi o relativo à arquitetura x64. Caso seu processador e/ou seu sistema seja de 32 bits, realize o download para a arquitetura x86.
+
+## Instalação
+
+### Descompactando o arquivo
+
+Primeiramente descompacte o arquivo _.tar.gz_ baixado. Em um terminal, abra o caminho onde o arquivo foi salvo e execute o seguinte comando:
+
+`$ tar -xvf jdk-8u20-linux-x64.tar.gz`
+
+Altere o nome do arquivo, caso seja necessário.
+
+### Movendo os arquivos extraídos
+
+Depois disso, copie ou mova a pasta extraída para o caminho _/usr/share/java/_. Isso pode ser feito com um dos seguintes comandos:
+
+`$ sudo mv java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
+
+ou
+
+`$ sudo cp -R java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
+
+### Adicionando "o caminho de casa"
+
+É preciso adicionar a variável de ambiente JAVA_HOME ao PATH do sistema, para que ele saiba onde encontrar o Java e possa executar as aplicações que dependem dele corretamente. Para isso, vamos editar ou criar um arquivo chamado _.bashrc_ na raíz da pasta _home_ do usuário, que pode ser acessada através do comando `$ cd ~`.
+
+Abra o arquivo com seu editor de texto favorito ou com o fornecido por padrão junto ao Ubuntu 14.04 LTS, como no comando a seguir:
+
+`$ sudo nano .bashrc`
+
+Adicione o seguinte conteúdo ao final do arquivo, mas __antes das definições do GVM__.
+
+```
+export JAVA_HOME="/usr/java/jdk1.8.0_20"
+export PATH=$PATH:$JAVA_HOME/bin
+```
+
+Salve com o atalho de teclado _CTRL + O_ e saia do editor com _CTRL + X_.
+
+### Verificando a instalação
+
+Feche todos os terminais abertos e depois abra novamente um. Depois, execute o seguinte comando para verificar se o Java foi instalado corretamente:
+
+`$ java -version`
+
+Informações sobre a versão instalada deverão aparecer na tela. Algo como:
+
+```
+java version "1.8.0_20"
+Java(TM) SE Runtime Environment (build 1.8.0_20-b26)
+Java HotSpot(TM) 64-Bit Server VM (build 25.20-b23, mixed mode)
+```
+
+# Instalando e configurando o _framework_ Groovy on Grails
+
 # Instalando e configurando o banco de dados MySQL
 
 O banco de dados escolhido para a utilização no sistema foi o MySQL 5.6 em sua versão comunitária e gratuita, por ele ser de fácil instalação no Ubuntu Linux versão 14.04, que é bastante atual e conta com suporte estendido (LTS) por mais 5 anos.
