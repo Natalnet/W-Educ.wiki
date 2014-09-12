@@ -38,15 +38,15 @@ Altere o nome do arquivo, caso seja necessário.
 
 Depois disso, copie ou mova a pasta extraída para o caminho _/usr/share/java/_. Isso pode ser feito com um dos seguintes comandos:
 
-`$ sudo mv java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
+`$ sudo cp -R java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
 
 ou
 
-`$ sudo cp -R java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
+`$ sudo mv java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
 
 ### Adicionando "o caminho de casa"
 
-É preciso adicionar a variável de ambiente JAVA_HOME ao PATH do sistema, para que ele saiba onde encontrar o Java e possa executar as aplicações que dependem dele corretamente. Para isso, vamos editar ou criar um arquivo chamado _.bashrc_ na raíz da pasta _home_ do usuário, que pode ser acessada através do comando `$ cd ~`.
+É preciso adicionar a variável de ambiente _JAVA_HOME_ ao _PATH_ do sistema, para que ele saiba onde encontrar o Java e possa executar corretamente as aplicações que dependem dele. Para isso, vamos editar ou criar um arquivo chamado _.bashrc_ na raíz da pasta _home_ do usuário, que pode ser acessada através do comando `$ cd ~`.
 
 Abra o arquivo com seu editor de texto favorito ou com o fornecido por padrão junto ao Ubuntu 14.04 LTS, como no comando a seguir:
 
