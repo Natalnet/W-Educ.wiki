@@ -36,13 +36,13 @@ Altere o nome do arquivo, caso seja necessário.
 
 ### Movendo os arquivos extraídos
 
-Depois disso, copie ou mova a pasta extraída para o caminho _/usr/share/java/_. Isso pode ser feito com um dos seguintes comandos:
+Depois disso, copie ou mova a pasta extraída para o caminho _/usr/java/_. Isso pode ser feito com um dos seguintes comandos:
 
-`$ sudo cp -R java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
+`$ sudo cp -R java-jdk-1.8.0_20/ /usr/java/java-jdk-1.8.0_20/`
 
 ou
 
-`$ sudo mv java-jdk-1.8.0_20/ /usr/share/java/java-jdk-1.8.0_20/`
+`$ sudo mv java-jdk-1.8.0_20/ /usr/java/java-jdk-1.8.0_20/`
 
 ### Adicionando "o caminho de casa"
 
