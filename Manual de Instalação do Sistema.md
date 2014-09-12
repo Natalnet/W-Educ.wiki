@@ -14,7 +14,7 @@ Aqui neste documento, serão descritos os procedimentos para plena configuraçã
 
 # Instalando e configurando o Java Development Kit
 
-O Grails é um _framework_ feito para a linguagem de programação Groovy. Apesar de não ser exatamente Java - mesmo apresentand diversas semelhanças - a linguagem é executada na Máquina Virtual Java. Para isso, deveremos instalar um kit de desenvolvimento atual da plataforma, compatível com o Java 8.
+O Grails é um _framework_ feito para a linguagem de programação Groovy. Apesar de não ser exatamente Java - mesmo apresentando diversas semelhanças - a linguagem é executada na Máquina Virtual Java. Para isso, deveremos instalar um kit de desenvolvimento atual da plataforma, compatível com o Java 8.
 
 ## Download
 
