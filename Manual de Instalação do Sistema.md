@@ -63,7 +63,7 @@ Salve com o atalho de teclado _CTRL + O_ e saia do editor com _CTRL + X_.
 
 ### Verificando a instalação
 
-Feche todos os terminais abertos e depois abra novamente um. Depois, execute o seguinte comando para verificar se o Java foi instalado corretamente:
+Feche todos os terminais abertos e depois abra novamente um. Execute o seguinte comando para verificar se o Java foi instalado corretamente:
 
 `$ java -version`
 
