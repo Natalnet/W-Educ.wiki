@@ -351,6 +351,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `TextOut(var1(int), LCD_LINEvar2(int), var3(String));`
 
+
 **Nome:** escrevernumero
 
 **Tipo:** Escrita
