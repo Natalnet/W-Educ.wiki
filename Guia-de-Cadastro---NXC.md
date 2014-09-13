@@ -1,11 +1,11 @@
-### Informações gerais sobre a linguagem
+## Informações gerais sobre a linguagem
 **Nome:** NXC
 
 **Robô associado:** Lego Mindstorms NXT
 
 **Descrição:** Linguagem baseada em C utilizada para programação de robôs Lego MindStorms NXT.
 
-### Compilação e envio
+## Compilação e envio
 **Código de compilação:** 
 
 `diretorio/nbc diretorio/nomedoprograma.nxc -O=diretorio/nomedoprograma.rxe`
@@ -19,7 +19,7 @@
 `diretorio/nbc.exe -d diretorio/nomedoprograma.nxc`
 
 
-### Cabeçalho e rodapé
+## Cabeçalho e rodapé
 Para um cadastro básico desta linguagem essas informações não são necessárias.
 
 ### Função principal e procedimentos
@@ -35,7 +35,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `funcao();`
 
-### Tipos de dados
+## Tipos de dados
 **Declaração de texto:** 
 
 `string variavel = "valor";`
@@ -56,7 +56,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `false`
 
-###Operadores lógicos e relacionais
+## Operadores lógicos e relacionais
 
 **e:** &&
 
@@ -76,9 +76,9 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 **<=:** <=
 
-###Estruturas de controle de fluxo
+## Estruturas de controle de fluxo
 
-**Se:** 
+### **Se:** 
 
 `if (condicao) {`
 
@@ -92,7 +92,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `}`
 
-**Enquanto:** 
+### **Enquanto:** 
 
 `while (condicao) {`
 
@@ -100,7 +100,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `}`
 
-**Repita:**
+### **Repita:**
 
 `repeat(var){`
 
@@ -108,7 +108,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `}`
 
-**Teste:** 
+### **Teste:** 
 
 `switch (variavel) {`
 
@@ -127,7 +127,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `}`
 
-**Para:** 
+### **Para:** 
 
 `for (int variavel = valor1; variavel < valor2; variavel+=passo) {`
 
@@ -136,7 +136,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 `}`
 
 
-**Farei:** 
+### **Farei:** 
 
 `do {`
 
@@ -144,7 +144,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `} while (condicao)`
 
-**Sair:** 
+### **Sair:** 
 
 `break;`
 
