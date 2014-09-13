@@ -162,6 +162,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `SetSensorTouch(IN_var1(int));`
 
+
 **Nome:** definircor
 
 **Tipo:** Outros
@@ -220,7 +221,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 **Código:** 
 
-**Sensor(IN_var1(int))**
+`Sensor(IN_var1(int))`
 
 **Nome:** toque
 
