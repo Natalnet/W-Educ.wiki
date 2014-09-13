@@ -148,22 +148,20 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `break;`
 
-### Funções
+## Funções
 
-**Nome:** definirtoque
+### **Nome:** definirtoque
 
 **Tipo:** Outros
 
 **Retorno:** Void
 
-**Nº de parâmetros: **1
+**Nº de parâmetros:** 1
 
 **Código:** 
 
 `SetSensorTouch(IN_var1(int));`
 
-
-**Nome:** definircor
 
 **Tipo:** Outros
 
@@ -175,7 +173,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `SetSensorColorFull(IN_var1(int));`
 
-**Nome:** definirluz
+### **Nome:** definirluz
 
 **Tipo:** Outros
 
@@ -187,7 +185,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `SetSensorColorRed(IN_var1(int));`
 
-**Nome:** definirultra
+### **Nome:** definirultra
 
 **Tipo:** Outros
 
@@ -199,7 +197,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `SetSensorLowspeed(IN_var1(int));`
 
-**Nome:** ultra
+### **Nome:** ultra
 
 **Tipo:** Leitura
 
@@ -211,7 +209,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `SensorUS(IN_var1(int))`
 
-**Nome:** cor
+### **Nome:** cor
 
 **Tipo:** Leitura
 
@@ -223,7 +221,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `Sensor(IN_var1(int))`
 
-**Nome:** toque
+### **Nome:** toque
 
 **Tipo:** Leitura
 
@@ -235,7 +233,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `SENSOR_var1(int)`
 
-**Nome:** espere
+### **Nome:** espere
 
 **Tipo:** Outros
 
@@ -247,7 +245,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `Wait(var1(int));`
 
-**Nome:** frente
+### **Nome:** frente
 
 **Tipo:** Movimentação
 
@@ -261,7 +259,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `Wait(var3(int));`
 
-**Nome:** tras
+### **Nome:** tras
 
 **Tipo:** Movimentação
 
@@ -275,7 +273,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `Wait(var3(int));`
 
-**Nome:** girar
+### **Nome:** girar
 
 **Tipo:** Movimentação
 
@@ -291,7 +289,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `Wait(var5(int));`
 
-**Nome:** parar
+### **Nome:** parar
 
 **Tipo:** Movimentação
 
@@ -303,7 +301,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `Off(var1(String));`
 
-**Nome:** tocar
+### **Nome:** tocar
 
 **Tipo:** Outros
 
@@ -315,7 +313,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `PlayTone(var1(int), var2(int));`
 
-**Nome:** frenterotacao
+### **Nome:** frenterotacao
 
 **Tipo:** Movimentação
 
@@ -327,7 +325,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 `RotateMotor(var1(String), var2(int), var3(int));`
 
-**Nome:** trasrotacao
+### **Nome:** trasrotacao
 
 **Tipo:** Movimentação
 
@@ -337,9 +335,9 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 
 **Código:** 
 
-**RotateMotor(var1(String), var2(int), -var3(int));**
+`RotateMotor(var1(String), var2(int), -var3(int));`
 
-**Nome:** escrever
+### **Nome:** escrever
 
 **Tipo:** Escrita
 
@@ -352,7 +350,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 `TextOut(var1(int), LCD_LINEvar2(int), var3(String));`
 
 
-**Nome:** escrevernumero
+### **Nome:** escrevernumero
 
 **Tipo:** Escrita
 
