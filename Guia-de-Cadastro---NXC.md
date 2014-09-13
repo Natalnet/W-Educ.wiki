@@ -117,6 +117,7 @@ Para um cadastro básico desta linguagem essas informações não são necessár
   `case (valor1): comandos1`
 
      `break;`
+
   `//teste2`
 
   `default: comandos2`
