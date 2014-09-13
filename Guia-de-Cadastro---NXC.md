@@ -6,13 +6,13 @@
 **Descrição:** Linguagem baseada em C utilizada para programação de robôs Lego MindStorms NXT.
 
 ### Compilação e envio
-**Código de compilação:** diretorio/nbc diretorio/nomedoprograma.nxc -O=diretorio/nomedoprograma.rxe
+**Código de compilação:** `diretorio/nbc diretorio/nomedoprograma.nxc -O=diretorio/nomedoprograma.rxe`
 
 **Extensão da linguagem:** nxc
 
 **Extensão do código enviado:** nxc
 
-**Chamada de sistema para envio:** diretorio/nbc.exe -d diretorio/nomedoprograma.nxc
+**Chamada de sistema para envio:** `diretorio/nbc.exe -d diretorio/nomedoprograma.nxc`
 
 
 ### Cabeçalho e rodapé
@@ -37,3 +37,33 @@ Para um cadastro básico desta linguagem essas informações não são necessár
 **Falso:** false
 
 ###Operadores lógicos e relacionais
+
+**e:** &&
+
+**ou:** ||
+
+**!:** !
+
+**=:** ==
+
+**!=:** !=
+
+**>:** >
+
+**>=:** >=
+
+**<:** <
+
+**<=:** <=
+
+###Estruturas de controle de fluxo
+
+**Se:** 
+
+if (condicao) {
+  comandos1
+}
+else {
+  comandos2
+}
+
