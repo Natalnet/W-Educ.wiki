@@ -77,6 +77,44 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.20-b23, mixed mode)
 
 # Instalando e configurando o _framework_ Groovy on Grails
 
+[Groovy](http://pt.wikipedia.org/wiki/Groovy) é uma linguagem de programação orientada a objetos compilada dinamicamente para [bytecode Java](http://pt.wikipedia.org/wiki/Bytecode_Java).
+
+Ela surgiu como uma alternativa à linguagem Java, muito semelhante a linguagens interpretadas ou _scripts_ como Python e Ruby. Além de apresentar características ausentes na Java como sintaxe estática e dinâmica; sintaxe nativa para listas, mapas, vetores e expressões regulares; closures e sobrecarga de operadoes, Groovy é compatível com bibliotecas e outros códigos Java, pois é executado junto a eles numa Máquina Virtual Java.
+
+Já o Grails (ou [Groovy on Grails](http://pt.wikipedia.org/wiki/Grails)) é um _framework_ voltado para o desenvolvimento de aplicações web de arquitetura [MVC (_Model View Controller_)](http://pt.wikipedia.org/wiki/MVC) e inspirado no [Ruby on Rails](http://pt.wikipedia.org/wiki/Ruby_on_Rails), que é executado sobre a plataforma Java. Alguns benefícios em sua utilização incluem suporte a bibliotecas, código legado e comunidade de desenvolvimento Java. Sua interface de banco de dados é também baseada em domínios, quando no Rails ela é baseada em modelos.
+
+Tecnologias sólidas do Java Enterprise como Spring e Hibernate estão presentes no _core_ do Grails, oferecendo confiança e robustez ao desenvolvedor.
+
+Um dos motivos da utilização do Groovy on Grails no projeto W-Educ foi a facilidade de integração e reaproveitamento do código da última versão do compilador da linguagem R-Educ, escrito em Java.
+
+## Instalando o Groovy enVironment Manager
+
+O GVM é um software criado para instalar e gerenciar versões paralelas de kits de desenvolvimento em sistemas baseados em Unix. Para instalar, basta executar em um terminal a seguinte linha:
+
+`$ curl -s get.gvmtool.net | bash`
+
+Pode ser necessário fechar todos os terminais abertos e depois abrir uma nova janela dele para que a instalação passe a funcionar.
+
+## Instalando a linguagem Groovy
+
+Com o GVM instalado, é hora de instalar a linguagem Groovy.
+
+`$ gvm install groovy`
+
+## Instalando o _framework_ Grails
+
+Instalar o Grails é uma tarefa fácil e ocorre de maneira semelhante à anterior. Vamos instalar a versão 2.4.3, que é a utilizada atualmente pelo projeto.
+
+`$ gvm install grails 2.4.3`
+
+Agora vamos especificar que é essa a versão que iremos utilizar por padrão:
+
+`$ gvm default grails 2.4.3`
+
+Se quiser alterar a versão do Grails apenas para a execução atual do Shell, execute o seguinte comando:
+
+`$ gvm use grails 2.4.3`
+
 # Instalando e configurando o banco de dados MySQL
 
 O banco de dados escolhido para a utilização no sistema foi o MySQL 5.6 em sua versão comunitária e gratuita, por ele ser de fácil instalação no Ubuntu Linux versão 14.04, que é bastante atual e conta com suporte estendido (LTS) por mais 5 anos.
