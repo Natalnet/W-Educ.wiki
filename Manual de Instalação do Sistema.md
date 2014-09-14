@@ -52,7 +52,7 @@ Abra o arquivo com seu editor de texto favorito ou com o fornecido por padrão j
 
 `$ sudo nano .bashrc`
 
-Adicione o seguinte conteúdo ao final do arquivo.
+Adicione o seguinte conteúdo ao final do arquivo:
 
 ```
 export JAVA_HOME="/usr/java/jdk1.8.0_20"
