@@ -2,15 +2,22 @@
 
 __EM CONSTRUÇÃO__
 
-Aqui neste documento, serão descritos os procedimentos para plena configuração do sistema W-Educ para que não existam dúvidas quanto a sua instalação. Se houver qualquer dúvida, pode-se entrar em contato com a organização Natalnet, com algum dos desenvolvedores ou qualquer outro membro da comunidade, pra que este material possa ser constantemente melhorado e os questionamentos sobre a instalação e configuração do sistema possam ser plenamente elucidados.
+Aqui neste documento serão descritos os procedimentos para plena configuração e funcionamento do sistema W-Educ. Para que não existissem dúvidas quanto a sua instalação, foi criado este manual. Mesmo assim, se houver qualquer confusão ou incerteza a respeito de qualquer tema, esteja ele aqui descrito ou não, pode-se entrar em contato a qualquer momento com algum membro da organização Natalnet, com algum dos desenvolvedores ou qualquer outro membro da comunidade. Para que este material seja constantemente melhorado e os questionamentos sobre a instalação e configuração do sistema possam ser ao máximo elucidados, solicitamos o seu _feedback_.
 
 # Índice
 
-1. Instalando e configurando o Java Development Kit
-2. Instalando e configurando o _framework_ Groovy on Grails
-3. Instalando e configurando o banco de dados MySQL
-4. Executando o sistema em um ambiente de desenvolvimento local
-5. Realizando o _deploy_ da aplicação em um ambiente de produção
+1. Utilização do Ubuntu Linux 14.04 LTS
+2. Instalando e configurando o Java Development Kit
+3. Instalando e configurando o _framework_ Groovy on Grails
+4. Instalando e configurando o banco de dados MySQL
+5. Executando o sistema em um ambiente de desenvolvimento local
+6. Realizando o _deploy_ da aplicação em um ambiente de produção
+
+# Utilização do Ubuntu Linux 14.04 LTS
+
+Por se tratar de um projeto de software livre, desejamos que o máximo de material necessário para a instalação, configuração e pleno funcionamento do mesmo seja igualmente _free-software_ ou _open-source_. Escolhemos então o sistema operacional Linux para utilizar nas instalação do projeto W-Educ. Mais precisamente a distribuição Ubuntu, mantida pela Canonical Ltd. e a Fundação Ubuntu. [informações sobre o _marketshare_ aqui].
+
+[informações sobre a versão de suporte extendido aqui]
 
 # Instalando e configurando o Java Development Kit
 
