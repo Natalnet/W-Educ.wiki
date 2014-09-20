@@ -6,7 +6,7 @@ Aqui neste documento serão descritos os procedimentos para plena configuração
 
 # Índice
 
-1. [Utilização do Ubuntu Linux LTS](utilização-do-ubuntu-linux-lts)
+1. [Utilização do Ubuntu Linux LTS](#utilização-do-ubuntu-linux-lts)
 2. Instalando e configurando o Java Development Kit
 3. Instalando e configurando o _framework_ Groovy on Grails
 4. Instalando e configurando o banco de dados MySQL
