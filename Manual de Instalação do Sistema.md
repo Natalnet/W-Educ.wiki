@@ -6,14 +6,15 @@ Aqui neste documento serão descritos os procedimentos para plena configuração
 
 # Índice
 
-1. Utilização do Ubuntu Linux 14.04 LTS
+1. Utilização do Ubuntu Linux LTS
 2. Instalando e configurando o Java Development Kit
 3. Instalando e configurando o _framework_ Groovy on Grails
 4. Instalando e configurando o banco de dados MySQL
-5. Executando o sistema em um ambiente de desenvolvimento local
-6. Realizando o _deploy_ da aplicação em um ambiente de produção
+5. Instalando o Git e obtendo o código-fonte atualizado
+6. Executando o sistema em um ambiente de desenvolvimento local
+7. Realizando o _deploy_ da aplicação em um ambiente de produção
 
-# Utilização do Ubuntu Linux 14.04 LTS
+# Utilização do Ubuntu Linux LTS
 
 Por se tratar de um projeto de software livre, desejamos que o máximo de material necessário para a instalação, configuração e pleno funcionamento do mesmo seja igualmente _free-software_ ou _open-source_. Escolhemos então o sistema operacional Linux para utilizar nas instalação do projeto W-Educ. Mais precisamente a distribuição Ubuntu, mantida pela Canonical Ltd. e a Fundação Ubuntu. [informações sobre o _marketshare_ aqui].
 
@@ -220,3 +221,67 @@ Para certificar-se de que os privilégios foram corretamnte cadastrados e recarr
 ```SQL
 FLUSH PRIVILEGES;
 ```
+
+# Instalando o Git e obtendo o código-fonte atualizado
+
+Todo o código-fonte do sistema é gerido pelo Git, um sistema de controle e versionamento de código-fonte descentralizado, e está armazenado no GitHub. Você pode fazer o download de um arquivo compactado com a extensão _.zip_ com todo o projeto, mas o ideal é que se utilize esse sistema de gerenciamento de código, para que se facilite a instalação, atualização e manutenção do projeto.
+
+## Instalação
+
+A instalação é simples e possui apenas um comando
+
+```
+$ sudo apt-get install git
+```
+
+## Obtenção do código-fonte
+
+Agora, escolha uma pasta para iniciar o projeto W-Educ em seu computador. Utilizarei neste exemplo a _home_ do usuário, que pode ser representada pelo caminho _/~_. Nessa pasta, execute os seguintes comandos:
+
+```
+$ cd /~
+$ git clone https://github.com/Natalnet/W-Educ.git
+```
+
+Uma pasta com o nome do projeto deverá ter sido criada e todos os arquivos relativos a ele e presentes no repositório devem ser baixados e salvos dentro dela.
+
+# Executando o sistema em um ambiente de desenvolvimento local
+
+Depois de executar os passos anteriores, você deve ter um ambiente de desenvolvimento completo com o Java, Groovy, Grails, MySQL e Git instalados. Agora, para executar o sistema em seu computador, entre na pasta do projeto e execute o seguite comando:
+
+```
+$ grails -reloading run-app
+```
+
+Uma nova instância do Groovy on Grails deverá ser executada e dentro de alguns instantes o sistema deverá estar disponível no seguinte endereço: [http://localhost:8080/weduc/](http://localhost:8080/weduc/).
+
+__NOTAS:__ 1) O Grails compila o código-fonte Groovy para _bytecode_. Na primeira execução, todos eles são compilados. Depois, apenas os arquivos que sofreram alterações precisam ser compilados novamente. 2) O parâmetro _-reloading_ serve para recompilar automaticamente o código-fonte alterado sem que seja preciso reiniciar o servidor. Ideal em um ambiente de desenvolvimento.
+
+# Realizando o _deploy_ da aplicação em um ambiente de produção
+
+Para preparar o projeto para _deploy_ em ambiente de produção, basta entrar em sua pasta e executar o seguinte comando:
+
+```
+$ grails war
+```
+
+Todo o código-fonte será compilado e junto com os _assets_ da aplicação serão armazenados em um arquivo _.war_. Esse arquivo é salvo na pasta _target/_, que fica dentro da pasta raiz do projeto. Com ele poderemos realizar o _deploy_ da aplicação.
+
+O processo de _deploy_ pode variar entre os servidores disponíveis no mercado. Utilizaremos neste exemplo o servidor Apache Tomcat.
+
+## Instalando o Apache Tomcat
+
+- download
+- instalação
+- execução
+
+## Realizando o _deploy_ do arquivo _.war_
+
+- copiar o arquivo
+- reinicialização do serviço
+
+## Criando um _proxy_ reverso
+
+## Instalando o Apache
+
+## configurando um _proxy_ reverso
