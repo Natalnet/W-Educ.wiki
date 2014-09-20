@@ -7,12 +7,12 @@ Aqui neste documento serão descritos os procedimentos para plena configuração
 # Índice
 
 1. [Utilização do Ubuntu Linux LTS](#utilização-do-ubuntu-linux-lts)
-2. Instalando e configurando o Java Development Kit
-3. Instalando e configurando o _framework_ Groovy on Grails
-4. Instalando e configurando o banco de dados MySQL
-5. Instalando o Git e obtendo o código-fonte atualizado
-6. Executando o sistema em um ambiente de desenvolvimento local
-7. Realizando o _deploy_ da aplicação em um ambiente de produção
+2. [Instalando e configurando o Java Development Kit](#instalando-e-configurando-o-java-development-kit)
+3. [Instalando e configurando o _framework_ Groovy on Grails](#instalando-e-configurando-o-framework-groovy-on-grails)
+4. [Instalando e configurando o banco de dados MySQL](#instalando-e-configurando-o-banco-de-dados-mysql)
+5. [Instalando o Git e obtendo o código-fonte atualizado](#instalando-o-git-e-obtendo-o-código-fonte-atualizado)
+6. [Executando o sistema em um ambiente de desenvolvimento local](#executando-o-sistema-em-um-ambiente-de-desenvolvimento-local)
+7. [Realizando o _deploy_ da aplicação em um ambiente de produção](#realizando-o-deploy-da-aplicação-em-um-ambiente-de-produção)
 
 # Utilização do Ubuntu Linux LTS
 
