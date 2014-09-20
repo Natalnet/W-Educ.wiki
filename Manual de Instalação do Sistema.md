@@ -239,7 +239,6 @@ $ sudo apt-get install git
 Agora, escolha uma pasta para iniciar o projeto W-Educ em seu computador. Utilizarei neste exemplo a _home_ do usuário, que pode ser representada pelo caminho _/~_. Nessa pasta, execute os seguintes comandos:
 
 ```
-$ cd /~
 $ git clone https://github.com/Natalnet/W-Educ.git
 ```
 
@@ -271,17 +270,33 @@ O processo de _deploy_ pode variar entre os servidores disponíveis no mercado. 
 
 ## Instalando o Apache Tomcat
 
-- download
-- instalação
-- execução
+### Download
+### Instalação
 
 ## Realizando o _deploy_ do arquivo _.war_
 
-- copiar o arquivo
-- reinicialização do serviço
+Entre na pasta em que foi salvo o arquivo _.war_. É a pasta _target/_ que fica na pasta raiz do projeto. Lá, execute o seguinte comando:
+
+```
+$ sudo cp *.war /var/lib/tomcat7/webapps/
+```
+
+Depois de alguns instantes o servidor deverá estar executando a versão atualizada do projeto. Caso isso não aconteça, pode ser necessário reinicializar o serviço:
+
+```
+$ sudo service tomcat7 restart
+```
 
 ## Criando um _proxy_ reverso
 
 ### Instalando o Apache
 
+Instalar o Apache é muito simples. Com apenas um comando isso é possível:
+
+```
+$ sudo apt-get install apache2
+```
+
 ### Configurando um _proxy_ reverso
+
+Depois de instalar o Apache, vamos configura-lo para redirecionar o usuário automaticamente para o sistema W-Educ de forma transparente. Em outras palavras, ao acessar [http://site.com/](http://site.com/) será como se o usuário estivesse acessando [http://site.com:8080/weduc/](http://site.com:8080/weduc/).
