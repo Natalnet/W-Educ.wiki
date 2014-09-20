@@ -198,7 +198,7 @@ Algo semelhante a isto deverá ser exibido:
 Apenas com o usuário _root_ do banco de dados e possível realizar qualquer operação em qualquer _schema_ cadastrado, mas isso é uma prática extremamente insegura e não recomendada. Para acessar o banco de dados de forma adequada, o sistema deve ter seu próprio nome de usuário. Vamos criar um usuário, ainda no MySQL, com os seguintes comando SQL:
 
 ```SQL
-CREATE USER 'weduc'@'%' IDENTIFIED BY 'r]:{-(3C1;k/Y5N';
+CREATE USER 'weduc'@'localhost';
 SET PASSWORD FOR weduc = PASSWORD('r]:{-(3C1;k/Y5N');
 ```
 
@@ -208,12 +208,10 @@ Assim foi criado o usuário __weduc__ identificado pela senha __r]:{-(3C1;k/Y5N_
 
 Além de um usuário próprio do sistema no banco de dados, é preciso que alguns privilégios sejam fornecidos. 
 
-__ATENÇÃO:__ esse tópico precisa ser editado. É possível que os privilégios cadastrados da maneira aqui descrita apresentem um nível de segurança insuficiente para aplicações em nível de produção. Se você está utilizando o sistema em um ambiente de desenvolvimento, poderá prosseguir, caso contrário, realize modificações no comando SQL ou aguarde uma revisão desse manual.
-
 O comando SQL para o fornecimento desses privilégios é o seguinte:
 
 ```SQL
-GRANT ALL PRIVILEGES ON weduc.* TO 'weduc'@'%' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON weduc.* TO 'weduc'@'localhost' WITH GRANT OPTION;
 ```
 
 Para certificar-se de que os privilégios foram corretamnte cadastrados e recarregados no sistema, vamos executar mais um comando SQL:
