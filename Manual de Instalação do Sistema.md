@@ -282,6 +282,6 @@ O processo de _deploy_ pode variar entre os servidores disponíveis no mercado. 
 
 ## Criando um _proxy_ reverso
 
-## Instalando o Apache
+### Instalando o Apache
 
-## configurando um _proxy_ reverso
+### Configurando um _proxy_ reverso
