@@ -3,7 +3,7 @@
 A linguagem R-Educ é uma linguagem de programação que foi criada para a programação de robôs. Ela reúne as estruturas básicas e tipos de dados das principais linguagens de programação e ao ser associada a ferramenta W-Educ ela se torna expansível. 
 Neste tutorial apresentaremos as principais estruturas desta linguagem.
 
-### Inícialização
+### Inicialização
 
 Todo programa na linguagem R-Educ deve conter as palavras reservadas **inicio** e **fim** que indicam que sequência de comandos deve ser executada ao executar o programa. Os programas na linguagem R-Educ devem conter a seguinte estrutura:
 
