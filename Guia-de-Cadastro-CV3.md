@@ -21,7 +21,7 @@
 
 ## Cabeçalho e rodapé
 
-**Cabeçalho
+**Cabeçalho**
 
 `/*`
  `* W-Educ`
