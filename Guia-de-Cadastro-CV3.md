@@ -12,7 +12,7 @@
 
 **Extensão da linguagem:** c
 
-**Extensão do código enviado:** nxc
+**Extensão do código enviado:** 
 
 **Chamada de sistema para envio:** 
 
