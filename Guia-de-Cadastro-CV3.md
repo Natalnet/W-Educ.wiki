@@ -38,6 +38,7 @@
 
 `int main(){`
 `OutputInit();`
+`ButtonLedInit();`
 `LCD tela;  `
 `LcdInit(tela.Lcd);`
 `LcdClear(tela.Lcd);`
@@ -46,6 +47,7 @@
 
 `comandos`
 
+`ButtonLedExit();`
 `SoundClose();`
 `SoundExit();`
 `LcdExit();`
@@ -389,3 +391,29 @@
 **Código:**
 
 `LcdText(tela.Lcd, var1(int), var2(int), var3(int));`
+
+### **Nome:** limpar
+
+**Tipo:** Escrita
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 0
+
+**Código:**
+
+`LcdClear(tela.Lcd);`
+
+### **Nome:** alerta
+
+**Tipo:** Escrita
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 1
+
+**Código:**
+
+`SetLedWarning(true);`
+`Wait(var1(int));`
+`SetLedWarning(false);`
