@@ -16,9 +16,9 @@ Aqui neste documento serão descritos os procedimentos para plena configuração
 
 # Utilização do Ubuntu Linux LTS
 
-Por se tratar de um projeto de software livre, desejamos que o máximo de material necessário para a instalação, configuração e pleno funcionamento do mesmo seja igualmente _free-software_ ou _open-source_. Escolhemos então o sistema operacional Linux para utilizar nas instalação do projeto W-Educ. Mais precisamente a distribuição Ubuntu, mantida pela Canonical Ltd. e a Fundação Ubuntu. [informações sobre o _marketshare_ aqui].
+Por se tratar de um projeto de software livre, desejamos que o máximo de material necessário para a instalação, configuração e pleno funcionamento do mesmo seja igualmente _free-software_ ou _open-source_. Escolhemos então o sistema operacional Linux para utilizar nas instalação do projeto W-Educ. Mais precisamente a distribuição Ubuntu, mantida pela Canonical Ltd. e a Fundação Ubuntu. [8.4% de todos os websites usam Ubuntu como servidor](http://w3techs.com/technologies/details/os-ubuntu/all/all).
 
-[informações sobre a versão de suporte extendido aqui]
+LTS significa _Long Term Support_, ou em uma tradução livre, Suporte Estendido. A Canonical Ltd. se compromete a entregar diversas atualizações do sistema e principalmente atualizações de performance e segurança durante um período de até cinco anos, permitindo que a manutenção dos servidores seja adiada e seus intervalos sejam um pouco mais espaçados, garantindo, no entanto, a segurança do sistema.
 
 # Instalando e configurando o Java Development Kit
 
