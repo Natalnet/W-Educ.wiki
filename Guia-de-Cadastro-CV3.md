@@ -23,35 +23,35 @@
 
 **Cabeçalho
 
-`/*
- * W-Educ
- * www.natalnet.br/w-educ
- * (C) Copyright 2014
-* Programa 1 - Andar em sentido direto por 4 segundos
- */
+`/*`
+ `* W-Educ`
+ `* www.natalnet.br/w-educ`
+ `* (C) Copyright 2014`
+`* Programa 1 - Andar em sentido direto por 4 segundos`
+ `*/`
 
-#include "CV3.h"`
+`#include "CV3.h"`
 
 
 ### Função principal e procedimentos
 **Declaração da função principal:** 
 
-`int main(){
-OutputInit();
-LCD tela;  
-LcdInit(tela.Lcd);
-LcdClear(tela.Lcd);
-SoundInit();
-SoundOpen();
+`int main(){`
+`OutputInit();`
+`LCD tela;  `
+`LcdInit(tela.Lcd);`
+`LcdClear(tela.Lcd);`
+`SoundInit();`
+`SoundOpen();`
 
-comandos
+`comandos`
 
-SoundClose();
-SoundExit();
-LcdExit();
-OutputClose();
-OutputExit();
-}`
+`SoundClose();`
+`SoundExit();`
+`LcdExit();`
+`OutputClose();`
+`OutputExit();`
+`}`
 
 **Declaração de outras funções:** 
 
