@@ -78,22 +78,35 @@
 **Declaração da função principal:** 
 
 `int main(){`
+
 `OutputInit();`
+
 `ButtonLedInit();`
+
 `LCD tela;  `
+
 `LcdInit(tela.Lcd);`
+
 `LcdClear(tela.Lcd);`
+
 `SoundInit();`
+
 `SoundOpen();`
 
 `comandos`
 
 `ButtonLedExit();`
+
 `SoundClose();`
+
 `SoundExit();`
+
 `LcdExit();`
+
 `OutputClose();`
+
 `OutputExit();`
+
 `}`
 
 **Declaração de outras funções:** 
@@ -232,17 +245,6 @@
 
 `SetSensorTouch(IN_var1(int));`
 
-### **Nome:** terminartoque
-
-**Tipo:** Outros
-
-**Retorno:** Void
-
-**Nº de parâmetros:** 1
-
-**Código:** 
-
-`CloseTouch();`
 ### **Nome:** terminartoque
 
 **Tipo:** Outros
