@@ -492,7 +492,7 @@
 
 **Código:**
 
-`LcdText(tela.Lcd, var1(int), var2(int), var3(int));`
+`LcdNum(tela.Lcd, var1(int), var2(int), var3(int));`
 
 ### **Nome:** limpar
 
