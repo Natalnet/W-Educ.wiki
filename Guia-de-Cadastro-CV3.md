@@ -232,7 +232,7 @@
 
 `SetSensorTouch(IN_var1(int));`
 
-### **Nome:** definircor
+### **Nome:** terminartoque
 
 **Tipo:** Outros
 
@@ -242,7 +242,42 @@
 
 **Código:** 
 
-`SetSensorColorFull(IN_var1(int));`
+`CloseTouch();`
+### **Nome:** terminartoque
+
+**Tipo:** Outros
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 1
+
+**Código:** 
+
+`CloseTouch();`
+
+### **Nome:** terminarultra
+
+**Tipo:** Outros
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 1
+
+**Código:** 
+
+`CloseUS();`
+
+### **Nome:** terminarcor
+
+**Tipo:** Outros
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 1
+
+**Código:** 
+
+`CloseColor();`
 
 ### **Nome:** definirluz
 
