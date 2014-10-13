@@ -50,6 +50,20 @@
 
 `fim`
 
+**7.** Ir para frente por uma rotação e girar em torno do eixo por 1 segundo
+
+`inicio`
+
+`frenterotacao(bc, 100, 360)`
+
+`girar(b, 100, c, 100, 1000)`
+
+`fim`
+
+**8.**
+
+
+
 
 ###  Programas básicos em R-Educ / NXC
 
