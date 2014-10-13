@@ -11,3 +11,30 @@
 `frente(bc, 100, 2000)`
 
 `fim`
+
+**2.** Ir para trás por 2 segundos
+
+`inicio`
+
+`tras(bc, 100, 2000)`
+
+`fim`
+
+**3.** Ir para frente por 2 rotações
+
+`inicio`
+
+`frenterotacao(bc, 100, 360)`
+
+`fim`
+
+**4.** Ir para trás por 2 rotações
+
+`inicio`
+
+`trasrotacao(bc, 100, 360)`
+
+`fim`
+
+
+
