@@ -15,3 +15,5 @@ Segue uma sugestão de atividade para disciplinas básicas como português, mate
 ### Química
 
 ### Português
+
+### Ética e cidadania
