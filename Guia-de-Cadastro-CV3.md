@@ -32,6 +32,25 @@
 
 `#include "CV3.h"`
 
+#define  a OUT_A
+#define  b OUT_B
+#define  c OUT_C
+#define  d OUT_D
+#define  ab OUT_AB
+#define  ac OUT_AC
+#define  ad OUT_AD
+#define  ba OUT_BA
+#define  bc OUT_BC
+#define  bd OUT_BD
+#define  ca OUT_CA
+#define  cb OUT_BC
+#define  cd OUT_CD
+#define  da OUT_DA
+#define  db OUT_DB
+#define  dc OUT_DC
+#define  abcd OUT_ALL
+#define  abc OUT_ABC
+
 
 ### Função principal e procedimentos
 **Declaração da função principal:** 
@@ -318,6 +337,18 @@
 `OnRev(var3(String), var4(int));`
 
 `Wait(var5(int));`
+
+### **Nome:** giraresquerda
+
+**Tipo:** Movimentação
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 5
+
+**Código:** 
+
+`RotateMotorEx(var1(string), var2(int), var3(int), var4(int), true, true);`
 
 ### **Nome:** parar
 
