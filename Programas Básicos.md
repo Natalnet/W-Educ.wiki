@@ -60,8 +60,21 @@
 
 `fim`
 
-**8.**
+**8.** Ir para frente se o sensor de toque na porta dois estiver pressionado.
 
+`inicio`
+
+`sensortoque(2)`
+
+`se (toque=1) entao {`
+
+`frente(bc, 100, 2000)`
+
+`}`
+
+`terminartoque()`
+
+`fim`
 
 
 
