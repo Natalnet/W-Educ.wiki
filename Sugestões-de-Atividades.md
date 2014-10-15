@@ -23,6 +23,21 @@ As atividades são organizadas em três níveis:
 
 ### Matemática
 
+* **Cálculo do Perímetro**
+
+Nível: 2
+
+Objetivo da Aula: Passar aos alunos o conhecimento sobre cálculo do perímetro de figuras geométricas.
+
+Material Necessário: Kit de robótica educacional, marcador para quadro branco, cartolina branca e régua.
+
+Etapas:
+* Apresentação de slides sobre o escalas e cálculos de distâncias.
+* Montagem de um robô móvel: o robô deve ser capaz de se locomover de forma precisa sobre a cartolina e segurar um marcador para quadro branco.
+* Programação: os alunos devem fazer um programa utilizando o ambiente W-Educ que permita com que o robô se locomova através de acionamentos aos sensores de toque.
+* Atividade: o professor deve sortear uma figura geométrica. Os alunos deverão controlar o robô para que este desenha a figura geométrica indicada pelo professor. Em seguida eles deverão fazer as medições e realizar o cálculo do perímetro da figura desenhada.
+
+
 ### Inglês
 
 ### Geografia
