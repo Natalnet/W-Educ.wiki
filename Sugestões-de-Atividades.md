@@ -29,9 +29,12 @@ Material Necessário: Kit de robótica educacional.
 
 Etapas:
 * Apresentação de slides sobre o funcionamento do sistema imunológico.
-* Montagem de um robô móvel: 
-* Programação: 
-* Atividade: 
+* Montagem de dois robôs móveis: o primeiro robô representará o CTD4, ele deverá ter um sensor de ultrassom posicionado para frente, um sensor de cor posicionado ao chão e um atuador capaz de derrubar um bloco de montagem. O segundo robô representa o Fagócito, ele deve ter um sensor ultrassônico posicionado para a frente, um sensor de cor posicionado para baixo e um atuador capaz de envolver um objeto(fagocitose). 
+* Programação: O programa do primeiro robô(CTD4) deve ter o objetivo de permanecer analisando o ambiente a sua volta com o uso do sensor de ultrassom até encontrar o antígeno(bloco com peças de montagem). Quando isso acontecer, o robô deve vai procurar a linha vermelha com o sensor de cor e segui-la até encontrar uma linha azul perpendicular a vermelha. Quando a linha azul for encontrada significa que bem a frente do robô 1 estará uma parede (feita com blocos de montagem) que estará impedindo o robô 2(Fagócito) de sair para destruir o antígeno. Sendo assim, o robô 1 vai usar seu atuador derrubar a parede para libertar o robô 2 e logo depois vai sair do caminho. Na programação do segundo robô deverá have um teste com o sensor de ultrassom para verificar se a parede já foi derrubada. Quando isso acontecer, o robô deverá seguir a linha vermelha. Quando a linha vermelha acabar, o robô deverá girar em torno do próprio eixo até encontrar o antígeno. Quando ele encontrar, deve se aproximar, envolver e remover o antígeno.
+*Atividade: Simulação do sistema imunológico. Os alunos deve posicionar os objetos no ambiente e verificar se a programação do robô está funcionando como desejado. (Observe a figura abaixo para montagem da atividade.)
+
+![Exemplo](https://www.dropbox.com/s/m0sq03dbqcufyne/sistemaimunologico.png?dl=1)
+
 
 * **Cadeia Alimentar**
 
