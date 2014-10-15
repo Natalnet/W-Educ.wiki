@@ -118,6 +118,22 @@ Etapas:
 
 ![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=1)
 
+* **Escambo**
+
+Nível: 1
+
+Objetivo da Aula: Passar aos alunos o escambo entre índios e portugueses.
+
+Material Necessário: Kit de robótica educacional e cubos com figuras de materiais que eram utilizados no escambo.
+
+Etapas:
+* Apresentação de slides sobre o escambo entre índios e portugueses.
+* Montagem de um robô móvel: o robô deverá ter acoplado a ele dois sensores de toque e uma garra.
+* Programação: o professor deverá colocar previamente no robô um programa que simule um controle remoto utilizando os sensores de toque.
+* Atividade: os alunos devem verificar dentre os cubos quais as coisas que eram de interesse dos índios e o que era de interesse dos portugueses. Em seguida deverá controlar o robô para levar o cubo para o lado certo. (Observe a figura abaixo para montagem da atividade.)
+
+![Exemplo](https://www.dropbox.com/s/zzwa26b9zntp6r4/Oficina%20-%20Escambo%20-%20N%C3%ADvel%201.png?dl=1)
+
 ### Química
 
 * **Tabela Periódica**
