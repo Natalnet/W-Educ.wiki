@@ -29,6 +29,8 @@ As atividades são organizadas em três níveis:
 
 * **Conhecendo as Escalas**
 
+Nível: 3
+
 Objetivo da Aula: Passar aos alunos o conhecimento sobre escalas e cálculo de distâncias em mapas.
 
 Material Necessário: Kit de robótica educacional, marcador para quadro branco, régua e mapa de algum país, estado, cidade ou região.
@@ -36,10 +38,25 @@ Material Necessário: Kit de robótica educacional, marcador para quadro branco,
 Etapas:
 * Apresentação de slides sobre o escalas e cálculos de distâncias.
 * Montagem de um robô móvel: o robô deve ser capaz de se locomover de forma precisa sobre o mapa e segurar um marcador para quadro branco.
-* Programação: os alunos devem fazer um programa que permita com que o robô se locomova através de acionamentos aos sensores de toque.
+* Programação: os alunos devem fazer um programa utilizando o ambiente W-Educ que permita com que o robô se locomova através de acionamentos aos sensores de toque.
 * Atividade: o professor deve indicar aos alunos qual o ponto de partida e o destino do robô, em seguida os alunos devem controlar o robô para ir de um ponto ao outro. Após terminada a locomoção os alunos deverão medir com a régua a distância percorrida com o robô e fazer o cálculo real da distância a partir da escala do mapa.
 
+
 ### Física
+
+* **Tipos de Bases**
+
+Nível: 1
+
+Objetivo da Aula: Passar aos alunos o conhecimento sobre sobre o uso de diferentes tipos de bases e sua influência na velocidade.
+
+Material Necessário: Kit de robótica educacional.
+
+Etapas:
+* Apresentação de slides sobre bases.
+* Montagem de dois robôs móveis: montagem de um robô com rodas e um com esteira.
+* Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que permita com que o robô se locomova.
+* Atividade: os alunos vão brincar de corrida com os robôs. Eles devem posicionar os robôs em diferentes tipos de solo e verificar qual robô foi mais rápido.
 
 ### História
 
