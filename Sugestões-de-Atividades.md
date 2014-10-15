@@ -89,9 +89,10 @@ Etapas:
 * Apresentação de slides sobre os diferentes "porquês" e seu uso.
 * Montagem de um robô móvel: o robô deverá ter acoplado a ele um sensor de cor. 
 * Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que permita com que o robô se locomova em linha reta, e ao encontrar alguma das cores vermelho, amarelo azul e verde deve parar e escrever na tela qual dos porquês deve ser utilizado. 
-* Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português.
+* Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português. (Observe a figura 1)
 
 ![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=1)
+Figura 1
 
 
 ### Ética e cidadania
