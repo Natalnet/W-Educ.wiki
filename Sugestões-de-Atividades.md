@@ -15,11 +15,24 @@ As atividades são organizadas em três níveis:
 2. Nível 2 - 8 a 12 anos
 3. Nível 3 - 13 a 17 anos
 
-
 ***
 
-
 ### Biologia
+
+* **Sistema Imunológico**
+
+Nível: 3
+
+Objetivo da Aula: Passar aos alunos o conhecimento sobre o sistema imunológico humano.
+
+Material Necessário: Kit de robótica educacional.
+
+Etapas:
+* Apresentação de slides sobre o funcionamento do sistema imunológico.
+* Montagem de um robô móvel: 
+* Programação: 
+* Atividade: 
+
 
 ### Matemática
 
@@ -39,6 +52,20 @@ Etapas:
 
 
 ### Inglês
+
+* **Falsos Cognatas**
+
+Nível: 2
+
+Objetivo da Aula: Passar aos alunos o conhecimento sobre falsos cognatas.
+
+Material Necessário: Kit de robótica educacional, cartolina.
+
+Etapas:
+* Apresentação de slides sobre os falsos cognatas.
+* Montagem de um robô móvel: 
+* Programação: 
+* Atividade: 
 
 ### Geografia
 
@@ -92,6 +119,20 @@ Etapas:
 ![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=1)
 
 ### Química
+
+* **Tabela Periódica**
+
+Nível: 3
+
+Objetivo da Aula: Passar aos alunos a formação e estrutura da tabela periódica
+
+Material Necessário: Kit de robótica educacional, cartolinas coloridas.
+
+Etapas:
+* Apresentação de slides sobre a estrutura da tabela periódica.
+* Montagem de um robô móvel: o robô deve possuir um sensor ultrassônico e um sensor de cor.
+* Programação: o robô deve ser programado para perceber que recebeu uma parte da tabela periódica através do sensor ultrassônico e levar ao local certo identificado as cores na cartolina.
+* Atividade: a atividade será a realização da montagem da tabela periódica. O robô deverá perceber através do sensor ultrassônico em uma ordem pré-definida um dos grupos da tabela periódica, e levar ao local correto sendo direcionado através do sensor de cor. 
 
 ### Português
 
