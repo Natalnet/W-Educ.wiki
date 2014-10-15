@@ -79,5 +79,18 @@ Etapas:
 
 ### Português
 
+Nível: 3
+
+Objetivo da Aula: Passar aos alunos o conhecimento sobre o uso dos "porquês"
+
+Material Necessário: Kit de robótica educacional, cartolinas, fitas coloridas.
+
+Etapas:
+* Apresentação de slides sobre os diferentes "porquês" e seu uso.
+* Montagem de um robô móvel: o robô deverá ter acoplado a ele um sensor de cor. 
+* Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que permita com que o robô se locomova em linha reta, e ao encontrar alguma das cores vermelho, amarelo azul e verde deve parar e escrever na tela qual dos porquês deve ser utilizado. 
+* Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português.
+
+
 ### Ética e cidadania
 
