@@ -75,6 +75,8 @@ Etapas:
 
 ### História
 
+* **Tróia**
+
 Nível: 2
 
 Objetivo da Aula: Passar aos alunos o conhecimento sobre o cavalo de Tróia e sobre a guerra de Tróia.
@@ -93,6 +95,8 @@ Etapas:
 
 ### Português
 
+* **Uso dos Porquês**
+
 Nível: 3
 
 Objetivo da Aula: Passar aos alunos o conhecimento sobre o uso dos "porquês"
@@ -110,6 +114,8 @@ Etapas:
 
 ### Ética e cidadania
 
+* **Coleta Seletiva**
+
 Nível: 1
 
 Objetivo da Aula: Passar aos alunos o conhecimento sobre a coleta seletiva do lixo
@@ -123,4 +129,3 @@ Etapas:
 * Atividade: os alunos devem controlar seu robô para que ele agarre o lixo e leve para a lixeira correta. (Observe a figura abaixo para montagem da atividade.)
 
 ![Exemplo 1](https://www.dropbox.com/s/xvjbcjv8c3hecvw/Oficina%20-%20Coleta%20seletiva%20N%C3%ADvel%201.png?dl=1)
-
