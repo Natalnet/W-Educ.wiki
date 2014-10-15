@@ -91,7 +91,7 @@ Etapas:
 * Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que permita com que o robô se locomova em linha reta, e ao encontrar alguma das cores vermelho, amarelo azul e verde deve parar e escrever na tela qual dos porquês deve ser utilizado. 
 * Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português.
 
-![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=0)
+![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=1)
 
 
 ### Ética e cidadania
