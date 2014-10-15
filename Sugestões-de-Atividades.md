@@ -89,10 +89,24 @@ Etapas:
 * Apresentação de slides sobre os diferentes "porquês" e seu uso.
 * Montagem de um robô móvel: o robô deverá ter acoplado a ele um sensor de cor. 
 * Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que permita com que o robô se locomova em linha reta, e ao encontrar alguma das cores vermelho, amarelo azul e verde deve parar e escrever na tela qual dos porquês deve ser utilizado. 
-* Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português. (Observe a figura abaixo.)
+* Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português. (Observe a figura abaixo para montagem da atividade.)
 
 ![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=1)
 
 
 ### Ética e cidadania
+
+Nível: 1
+
+Objetivo da Aula: Passar aos alunos o conhecimento sobre a coleta seletiva do lixo
+
+Material Necessário: Kit de robótica educacional, cartolinas coloridas, cubos coloridos, imagens de diferentes tipos de lixo.
+
+Etapas:
+* Apresentação de slides sobre a coleta seletiva.
+* Montagem de um robô móvel: o robô deverá ter acoplado a ele uma garra fixa e dois sensores de toque.
+* Programação: o professor deve colocar no robô uma programação que permita o controle da movimentação do robô a partir do acionamento dos sensores de toque.
+* Atividade: os alunos devem controlar seu robô para que ele agarre o lixo e leve para a lixeira correta. (Observe a figura abaixo para montagem da atividade.)
+
+![Exemplo 1](https://www.dropbox.com/s/xvjbcjv8c3hecvw/Oficina%20-%20Coleta%20seletiva%20N%C3%ADvel%201.png?dl=1)
 
