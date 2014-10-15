@@ -130,12 +130,13 @@ Objetivo da Aula: Passar aos alunos o conhecimento sobre o cavalo de Tróia e so
 Material Necessário: Kit de robótica educacional e bonecos.
 
 Etapas:
-* Apresentação de slides sobre os diferentes "porquês" e seu uso.
-* Montagem de um robô móvel: o robô deverá ter acoplado a ele um sensor de cor. 
-* Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que permita com que o robô se locomova em linha reta, e ao encontrar alguma das cores vermelho, amarelo azul e verde deve parar e escrever na tela qual dos porquês deve ser utilizado. 
-* Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português. (Observe a figura abaixo para montagem da atividade.)
+* Apresentação de slides sobre Tróia
+* Montagem de um robô que se assemelhe a ilustração do cavalo de Tróia apresentado.
+* Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que simule um controle remoto utilizando sensores de toque.
+* Atividade: a atividade será uma corrida de cavalos. Os grupos deverão percorrer o percurso da Grécia a Tróia e descarregar todos os soldados no menor tempo possível. Entretanto, cada cavalo deve levar até 5 soldados por vez. Então quando os 5 forem descarregados, o cavalo deve buscar mais soldados na Grécia. O grupo que trouxer mais soldados em determinado intervalo de tempo, vence. (Observe a figura abaixo para montagem da atividade.)
 
-![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=1)
+![Exemplo](https://www.dropbox.com/s/8lvbr9nztiwe6ip/Troia.png?dl=1)
+
 
 * **Escambo**
 
@@ -180,13 +181,12 @@ Objetivo da Aula: Passar aos alunos o conhecimento sobre o uso dos "porquês"
 Material Necessário: Kit de robótica educacional, cartolinas, fitas coloridas.
 
 Etapas:
-* Apresentação de slides sobre Tróia
-* Montagem de um robô que se assemelhe a ilustração do cavalo de Tróia apresentado.
-* Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que simule um controle remoto utilizando sensores de toque.
-* Atividade: a atividade será uma corrida de cavalos. Os grupos deverão percorrer o percurso da Grécia a Tróia e descarregar todos os soldados no menor tempo possível. Entretanto, cada cavalo deve levar até 5 soldados por vez. Então quando os 5 forem descarregados, o cavalo deve buscar mais soldados na Grécia. O grupo que trouxer mais soldados em determinado intervalo de tempo, vence. (Observe a figura abaixo para montagem da atividade.)
+* Apresentação de slides sobre os diferentes "porquês" e seu uso.
+* Montagem de um robô móvel: o robô deverá ter acoplado a ele um sensor de cor. 
+* Programação: os alunos devem fazer um programa utilizando o ambiente de programação gráfica do W-Educ que permita com que o robô se locomova em linha reta, e ao encontrar alguma das cores vermelho, amarelo azul e verde deve parar e escrever na tela qual dos porquês deve ser utilizado. 
+* Atividade: os alunos devem posicionar o robô na linha preta e este deverá buscar uma das fitas posicionadas no meio das frases e verificar qual o porquê indicado pelo robô. Os alunos deverão dizer qual o motivo daquela escolha de acordo com as regras do português. (Observe a figura abaixo para montagem da atividade.)
 
-![Exemplo](https://www.dropbox.com/s/8lvbr9nztiwe6ip/Troia.png?dl=1)
-
+![Exemplo](https://www.dropbox.com/s/3tt57gwfbf0ijb9/Porque.jpg?dl=1)
 
 ### Ética e cidadania
 
