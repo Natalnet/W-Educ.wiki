@@ -33,6 +33,22 @@ Etapas:
 * Programação: 
 * Atividade: 
 
+* **Cadeia Alimentar**
+
+Nível: 1
+
+Objetivo da Aula: Passar aos alunos o conhecimento sobre a cadeia alimentar.
+
+Material Necessário: Kit de robótica educacional, imagens de animais.
+
+Etapas:
+* Apresentação de slides sobre o funcionamento do sistema imunológico.
+* Montagem de um robô móvel: o robô deve ter acoplado a ele dois sensores de toque.
+* Programação: o professor deve colocar no robô uma programação que permita o controle da movimentação do robô a partir do acionamento dos sensores de toque.
+* Atividade: O professor deve espalhar as imagens da cadeia alimentar de acordo com a figura e os alunos devem construir um labirinto utilizando peças de montagem. O aluno deve percorrer o labirinto que representa a cadeia alimentar seguindo o seu curso padrão. Todas as informações necessárias para essa etapa deverá ser apresentada na primeira etapa da oficina. O robô só conseguirá sair do labirinto caso siga o caminho correto da cadeia alimentar. (Observe a figura abaixo para montagem da atividade.)
+
+![Exemplo](https://www.dropbox.com/s/jlwucw2iz48cx69/cadeia.png?dl=1)
+
 
 ### Matemática
 
