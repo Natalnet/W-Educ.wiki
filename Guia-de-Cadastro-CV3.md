@@ -281,6 +281,31 @@
 
 `CloseColor();`
 
+
+### **Nome:** terminarluz
+
+**Tipo:** Outros
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 1
+
+**Código:** 
+
+`CloseColor();`
+
+### **Nome:** definircor
+
+**Tipo:** Outros
+
+**Retorno:** Void
+
+**Nº de parâmetros:** 1
+
+**Código:** 
+
+`SetSensorColorFull(IN_var1(int));`
+
 ### **Nome:** definirluz
 
 **Tipo:** Outros
@@ -318,6 +343,18 @@
 `SensorUS(IN_var1(int))`
 
 ### **Nome:** cor
+
+**Tipo:** Leitura
+
+**Retorno:** float
+
+**Nº de parâmetros:** 1
+
+**Código:** 
+
+`SensorColor(IN_var1(int))`
+
+### **Nome:** luz
 
 **Tipo:** Leitura
 
