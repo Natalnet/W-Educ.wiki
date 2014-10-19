@@ -37,7 +37,7 @@ Atente também para a arquitetura alvo. No nosso caso, a máquina e o Ubuntu Lin
 Ao realizar o download via linha de comando com o comando _wget_, por exemplo, pode ser que seja carregada uma página HTML ao invés do arquivo compactado em si. Para corrigir isso, adicione os seguinte parâmetros ao comando, como no exemplo a seguir:
 
 ```
-wget --no-check-certificate --no-cookies --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u25-b17/jdk-8u25-linux-x64.tar.gz
+$ wget --no-check-certificate --no-cookies --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u25-b17/jdk-8u25-linux-x64.tar.gz
 ```
 
 ## Instalação
