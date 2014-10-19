@@ -207,7 +207,7 @@ Apenas com o usuário _root_ do banco de dados e possível realizar qualquer ope
 
 ```SQL
 CREATE USER 'weduc'@'localhost';
-SET PASSWORD FOR weduc = PASSWORD('r]:{-(3C1;k/Y5N');
+SET PASSWORD FOR 'weduc'@'localhost' = PASSWORD('r]:{-(3C1;k/Y5N');
 ```
 
 Assim foi criado o usuário __weduc__ identificado pela senha __r]:{-(3C1;k/Y5N__. A senha foi gerada através [deste site](https://strongpasswordgenerator.com/). Por questões de segurança, recomendamos que uma nova senha seja gerada para sua própria instalação.
