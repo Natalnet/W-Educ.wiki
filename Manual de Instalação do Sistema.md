@@ -32,6 +32,14 @@ Certifique-se de escolher a versão correta para o seu sistema operacional, ness
 
 Atente também para a arquitetura alvo. No nosso caso, a máquina e o Ubuntu Linux instalado estão operando com um processador de 64 bits, então o arquivo baixado foi o relativo à arquitetura x64. Caso seu processador e/ou seu sistema seja de 32 bits, realize o download para a arquitetura x86.
 
+### Nota
+
+Ao realizar o download via linha de comando com o comando _wget_, por exemplo, pode ser que seja carregada uma página HTML ao invés do arquivo compactado em si. Para corrigir isso, adicione os seguinte parâmetros ao comando, como no exemplo a seguir:
+
+```
+wget --no-check-certificate --no-cookies --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u25-b17/jdk-8u25-linux-x64.tar.gz
+```
+
 ## Instalação
 
 ### Descompactando o arquivo
