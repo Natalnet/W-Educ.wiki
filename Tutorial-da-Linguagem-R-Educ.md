@@ -126,7 +126,7 @@ A estrutura farei da linguagem R-Educ representa um comando de repetição condi
 
 **Repita**
 
-A estrutura enquanto da linguagem R-Educ representa um comando de repetição contada. A utilização desta estrutura faz com que um conjunto de comandos seja executado determinado número de vezes. Abaixo apresentamos como deve ser utilizada esta estrutura para que um conjunto de comando seja executado 5 vezes.
+A estrutura repita da linguagem R-Educ representa um comando de repetição contada. A utilização desta estrutura faz com que um conjunto de comandos seja executado determinado número de vezes. Abaixo apresentamos como deve ser utilizada esta estrutura para que um conjunto de comando seja executado 5 vezes.
 
 `repita 5 vezes {`
 
