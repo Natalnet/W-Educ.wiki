@@ -63,7 +63,7 @@ fim
 
 ```
 inicio
-    sensortoque(2)
+    definirtoque(2)
     se (toque=1) entao {
         frente(bc, 100, 2000)
     }
