@@ -2,4 +2,4 @@ Para que seja realizado o cadastro de linguagens no ambiente W-Educ é necessár
 
 [Linguagem NXC](https://github.com/Natalnet/W-Educ/wiki/Guia-de-Cadastro---NXC)
 
-[Linguagem CV3](https://github.com/Natalnet/W-Educ/wiki/Guia-de-Cadastro---CV3)
+[Linguagem CV3](https://github.com/Natalnet/W-Educ/wiki/Guia-de-Cadastro-CV3)
